@@ -1,0 +1,7 @@
+{
+    "module": "aggregated_classification",
+    "input": "codanics_prokka_hybrid_genome_assembly.fna",
+    "input_md5": "80d395c72cd147cae124397351cd551d",
+    "start_time": "2026-01-04T13:53:16.265519+08:00",
+    "parameters": {}
+}

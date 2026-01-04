@@ -1,0 +1,17 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+1:3365389-3366744|-  -            452 1395197at2           -            157   1.5e-34  117.3  14.0   1   4   2.3e-17     1e-13   49.6   2.1     2    59    10    80     9    88 0.88 1_2857 # 3365389 # 3366744 # -1 # ID=1_2857;partial=00;start_type=ATG;rbs_motif=AATAA;rbs_spacer=4bp;gc_cont=0.462
+1:3365389-3366744|-  -            452 1395197at2           -            157   1.5e-34  117.3  14.0   2   4   1.8e-10   8.3e-07   27.2   0.0    57   100    96   139    92   148 0.86 1_2857 # 3365389 # 3366744 # -1 # ID=1_2857;partial=00;start_type=ATG;rbs_motif=AATAA;rbs_spacer=4bp;gc_cont=0.462
+1:3365389-3366744|-  -            452 1395197at2           -            157   1.5e-34  117.3  14.0   3   4   4.2e-15   1.9e-11   42.2   0.2    94   141   358   409   340   414 0.79 1_2857 # 3365389 # 3366744 # -1 # ID=1_2857;partial=00;start_type=ATG;rbs_motif=AATAA;rbs_spacer=4bp;gc_cont=0.462
+1:3365389-3366744|-  -            452 1395197at2           -            157   1.5e-34  117.3  14.0   4   4     0.013        58    1.7   0.2   137   157   428   448   423   448 0.87 1_2857 # 3365389 # 3366744 # -1 # ID=1_2857;partial=00;start_type=ATG;rbs_motif=AATAA;rbs_spacer=4bp;gc_cont=0.462
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1395197at2.hmm
+# Target file:     06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout 06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/run_bacteria_odb10/hmmer_output/1395197at2.out --cpu 1 /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1395197at2.hmm 06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly
+# Date:            Sat Jan  3 20:35:39 2026
+# [ok]

@@ -1,0 +1,18 @@
+{
+    "module": "summary",
+    "input": "codanics_prokka_hybrid_genome_assembly.fna",
+    "input_md5": "80d395c72cd147cae124397351cd551d",
+    "start_time": "2026-01-04T13:46:50.008206+08:00",
+    "parameters": {
+        "min_score": 0,
+        "max_fdr": 1,
+        "min_number_genes": 0,
+        "min_plasmid_hallmarks": 0,
+        "min_plasmid_hallmarks_short_seqs": 0,
+        "min_virus_hallmarks": 0,
+        "min_virus_hallmarks_short_seqs": 0,
+        "min_plasmid_marker_enrichment": -100,
+        "min_virus_marker_enrichment": -100,
+        "max_uscg": 100
+    }
+}

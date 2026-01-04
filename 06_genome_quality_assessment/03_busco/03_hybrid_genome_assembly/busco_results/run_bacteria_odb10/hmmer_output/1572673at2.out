@@ -1,0 +1,15 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+1:4059830-4060456|-  -            209 1572673at2           -            108   3.4e-33  111.8   6.6   1   2   7.4e-36   3.4e-32  108.6   3.0     8    88    44   124    36   128 0.96 1_3445 # 4059830 # 4060456 # -1 # ID=1_3445;partial=00;start_type=ATG;rbs_motif=TAA;rbs_spacer=10bp;gc_cont=0.402
+1:4059830-4060456|-  -            209 1572673at2           -            108   3.4e-33  111.8   6.6   2   2    0.0021       9.5    4.2   0.1    82   106   178   203   157   205 0.73 1_3445 # 4059830 # 4060456 # -1 # ID=1_3445;partial=00;start_type=ATG;rbs_motif=TAA;rbs_spacer=10bp;gc_cont=0.402
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1572673at2.hmm
+# Target file:     06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout 06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/run_bacteria_odb10/hmmer_output/1572673at2.out --cpu 1 /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1572673at2.hmm 06_genome_quality_assessment/03_busco/03_hybrid_genome_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly
+# Date:            Sat Jan  3 20:35:39 2026
+# [ok]

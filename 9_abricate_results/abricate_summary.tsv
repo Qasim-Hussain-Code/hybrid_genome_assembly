@@ -1,0 +1,5 @@
+#FILE	NUM_FOUND	CfiA28	ErmF	cfiA13_1	cfiA28	erm(F)	erm(F)_3	nimE	nimE_1	tet(Q)	tet(Q)_1
+9_abricate_results/abricate_card_results.tsv	4	100.00	100.00	.	.	.	.	100.00	.	99.95;100.00	.
+9_abricate_results/abricate_ncbi_results.tsv	4	.	.	.	100.00	100.00	.	100.00	.	100.00;100.00	.
+9_abricate_results/abricate_resfinder_results.tsv	4	.	.	100.00	.	.	100.00	.	100.00	.	100.00;100.00
+9_abricate_results/abricate_vfdb_results.tsv	0	.	.	.	.	.	.	.	.	.	.

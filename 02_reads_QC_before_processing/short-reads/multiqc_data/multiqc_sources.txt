@@ -1,0 +1,3 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	codanics_1	/home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/02_reads_QC_before_processing/short-reads/codanics_1_fastqc/fastqc_data.txt
+FastQC	all_sections	codanics_2	/home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/02_reads_QC_before_processing/short-reads/codanics_2_fastqc/fastqc_data.txt

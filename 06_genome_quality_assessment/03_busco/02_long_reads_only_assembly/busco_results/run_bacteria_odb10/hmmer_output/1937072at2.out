@@ -1,0 +1,16 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+2:433567-433977|+    -            137 1937072at2           -             71   1.2e-28   98.0   0.0   1   1   5.1e-32     2e-28   97.3   0.0     1    70     1    76     1    77 0.95 2_936 # 433567 # 433977 # 1 # ID=2_936;partial=00;start_type=ATG;rbs_motif=AAAAA;rbs_spacer=12bp;gc_cont=0.438
+1:427942-428511|+    -            190 1937072at2           -             71    0.0026   16.8   0.0   1   1   1.1e-06    0.0042   16.1   0.0    20    65   128   173   120   179 0.89 1_961 # 427942 # 428511 # 1 # ID=1_961;partial=00;start_type=ATG;rbs_motif=AAAAA;rbs_spacer=6bp;gc_cont=0.458
+1:2675748-2675954|+  -             69 1937072at2           -             71     0.032   13.3   0.0   1   1   1.1e-05     0.043   12.9   0.0    35    54    37    56    29    58 0.92 1_5806 # 2675748 # 2675954 # 1 # ID=1_5806;partial=00;start_type=ATG;rbs_motif=None;rbs_spacer=None;gc_cont=0.459
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1937072at2.hmm
+# Target file:     06_genome_quality_assessment/03_busco/02_long_reads_only_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa
+# Option settings: hmmsearch --domtblout 06_genome_quality_assessment/03_busco/02_long_reads_only_assembly/busco_results/run_bacteria_odb10/hmmer_output/1937072at2.out --cpu 1 /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly/busco_downloads/lineages/bacteria_odb10/hmms/1937072at2.hmm 06_genome_quality_assessment/03_busco/02_long_reads_only_assembly/busco_results/prodigal_output/predicted_genes/predicted.faa 
+# Current dir:     /home/kpchuang/Documents/03_whole_genome_assembly/01_raw_reads/hybrid_genome_assembly
+# Date:            Sat Jan  3 20:35:11 2026
+# [ok]

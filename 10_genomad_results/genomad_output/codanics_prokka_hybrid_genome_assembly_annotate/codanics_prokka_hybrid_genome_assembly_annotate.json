@@ -1,0 +1,11 @@
+{
+    "module": "annotate",
+    "input": "codanics_prokka_hybrid_genome_assembly.fna",
+    "input_md5": "80d395c72cd147cae124397351cd551d",
+    "start_time": "2026-01-04T13:53:18.605410+08:00",
+    "parameters": {
+        "use_minimal_db": false,
+        "sensitivity": 4.2,
+        "evalue": 0.001
+    }
+}

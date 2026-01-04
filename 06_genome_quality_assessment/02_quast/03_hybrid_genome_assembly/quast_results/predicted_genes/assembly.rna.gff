@@ -1,0 +1,19 @@
+##gff-version 3
+1	barrnap:0.8	rRNA	2386055	2386160	3.2e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	2386255	2389135	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	2389700	2391224	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA
+1	barrnap:0.8	rRNA	3072802	3072907	3.1e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	3073002	3075882	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	3076373	3077897	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA
+1	barrnap:0.8	rRNA	3686133	3686238	3.1e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	3686333	3689232	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	3689726	3691250	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA
+1	barrnap:0.8	rRNA	3746225	3746330	3.1e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	3746425	3749305	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	3749795	3751319	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA
+1	barrnap:0.8	rRNA	3971042	3971147	3.1e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	3971242	3974122	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	3974613	3976137	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA
+1	barrnap:0.8	rRNA	4432844	4432949	3.2e-11	-	.	Name=5S_rRNA;product=5S ribosomal RNA
+1	barrnap:0.8	rRNA	4433044	4435917	0	-	.	Name=23S_rRNA;product=23S ribosomal RNA
+1	barrnap:0.8	rRNA	4436410	4437924	0	-	.	Name=16S_rRNA;product=16S ribosomal RNA

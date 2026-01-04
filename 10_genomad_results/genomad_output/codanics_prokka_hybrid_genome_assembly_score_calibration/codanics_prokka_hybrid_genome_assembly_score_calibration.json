@@ -1,0 +1,10 @@
+{
+    "module": "score_calibration",
+    "input": "codanics_prokka_hybrid_genome_assembly.fna",
+    "input_md5": "80d395c72cd147cae124397351cd551d",
+    "start_time": "2026-01-04T14:00:14.832048+08:00",
+    "parameters": {
+        "composition": "auto",
+        "force_auto": false
+    }
+}

@@ -1,0 +1,24 @@
+# Raw sequencing data (large files)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# ignore bam files
+*.bam
+*.bai
+
+# ignore intermediate assembly files
+*.tmp
+*.log
+
+# Large files in specific directories
+01_raw_reads/**/*.fastq.gz
+03_reads_processed/**/*.fastq.gz
+
+# Plassembler output (keep only README.md)
+08_plassembler_output/*
+!08_plassembler_output/README.md
+
+# Keep README files
+!**/README.md
